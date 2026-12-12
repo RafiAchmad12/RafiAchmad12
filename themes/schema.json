@@ -1,29 +1,14 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "GitHub Profile Animated SVG Banner Tokens",
-  "description": "Configuration schema for generating self-contained animated GitHub profile SVG banners.",
+  "title": "Scene-Agnostic Banner Prompt Spec",
+  "description": "Schema for compiling one-shot SVG banner prompts from docs/BANNER_PROMPT.md for any theme.",
   "type": "object",
-  "required": [
-    "name",
-    "ariaLabel",
-    "canvas",
-    "palette",
-    "particles"
-  ],
+  "required": ["name", "canvas", "focalPosition", "layers", "animations"],
   "properties": {
     "name": {
       "type": "string",
-      "description": "Human-readable theme identifier."
-    },
-    "scene": {
-      "type": "string",
-      "enum": ["arctic-aurora", "alpine-blue-hour"],
-      "default": "arctic-aurora",
-      "description": "Scene geometry template to render."
-    },
-    "ariaLabel": {
-      "type": "string",
-      "description": "Accessible SVG description for screen readers."
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Gallery slug (outputs to assets/<name>.svg)."
     },
     "canvas": {
       "type": "object",
@@ -34,19 +19,27 @@
         "rx": { "type": "integer", "minimum": 0, "maximum": 40 }
       }
     },
-    "palette": {
-      "type": "object",
-      "description": "Hex color tokens matching the selected scene template."
+    "focalPosition": {
+      "type": "string",
+      "enum": ["LEFT", "RIGHT", "CENTER"]
     },
-    "particles": {
+    "layers": {
       "type": "object",
-      "required": ["seed", "starCount"],
+      "required": ["backdrop", "skyEffects", "midground", "foreground", "subject"],
       "properties": {
-        "seed": { "type": "integer" },
-        "starCount": { "type": "integer", "minimum": 10, "maximum": 60 },
-        "snowCount": { "type": "integer", "minimum": 10, "maximum": 50 },
-        "fireflyCount": { "type": "integer", "minimum": 10, "maximum": 40 }
+        "backdrop": { "type": "string" },
+        "skyEffects": { "type": "string" },
+        "midground": { "type": "string" },
+        "foreground": { "type": "string" },
+        "subject": { "type": "string" },
+        "particles": { "type": "string" },
+        "typography": { "type": "string" }
       }
+    },
+    "animations": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "type": "string" }
     }
   }
 }

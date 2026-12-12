@@ -1,0 +1,19 @@
+{
+  "name": "cyberpunk-rooftop",
+  "canvas": { "width": 900, "height": 260, "rx": 14 },
+  "focalPosition": "RIGHT",
+  "layers": {
+    "backdrop": "Deep purple-black night sky gradient (#090418 to #1a0b38) with a subtle synthwave grid glow along the lower horizon.",
+    "skyEffects": "Soft neon magenta (#f72585) and electric cyan (#00f5d4) atmospheric haze and glowing holographic billboards in the distance.",
+    "midground": "Minimalist dark skyscraper silhouettes (#120929 to #1e1240) dotted with tiny warm and cyan lit apartment windows.",
+    "foreground": "A sleek dark concrete rooftop ledge with rooftop AC unit, railing, and glowing neon puddle reflections.",
+    "subject": "Tux (or a hooded developer silhouette) sitting on the rooftop ledge with an open glowing laptop and a neon coffee cup.",
+    "particles": "Diagonal drifting neon rain streaks, flickering neon sign glow, and a blinking terminal cursor on the laptop screen."
+  },
+  "animations": {
+    "Sky & Haze": "Slow atmospheric neon glow pulse (8s–12s ease-in-out infinite alternate).",
+    "Neon & Laptop": "Subtle neon sign flicker and steady blinking cursor (1s–1.6s steps/alternate).",
+    "Character": "Calm breathing motion and gentle coffee steam wisps.",
+    "Rain": "Seamless diagonal rain streaks falling cleanly across the frame (3s–5s linear infinite)."
+  }
+}

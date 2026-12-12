@@ -1,64 +1,19 @@
 {
   "name": "ember-ridge",
-  "ariaLabel": "Arctic night sky with solar amber aurora, snowy mountains, campsite, and Tux the Linux penguin",
-  "canvas": {
-    "width": 900,
-    "height": 260,
-    "rx": 14
+  "canvas": { "width": 900, "height": 260, "rx": 14 },
+  "focalPosition": "RIGHT",
+  "layers": {
+    "backdrop": "A deep twilight violet-indigo linear gradient (#090612 to #261634) filled with 30 warm cream stars (#fff2e0).",
+    "skyEffects": "Two overlapping translucent solar-amber aurora ribbons (#ff9e00, #ff5400, #9d4edd) with soft <feGaussianBlur> glow.",
+    "midground": "Jagged violet-slate peaks (#211635 to #2c1e45) with lavender snowdrifts (#c9bdd6 to #f8f3fc).",
+    "foreground": "A cozy geometric A-frame tent glowing amber (#ffb703) beside a crackling stone-ringed campfire (#ff5400, #ff9e00, #ffe169).",
+    "subject": "Tux wearing an orange knit beanie (#f97316), seated on a snow-dusted log holding a steaming mug.",
+    "particles": "26 falling warm-white snowflakes and rising campfire embers."
   },
-  "palette": {
-    "sky": {
-      "top": "#090612",
-      "mid": "#160d24",
-      "bottom": "#261634",
-      "stars": "#fff2e0"
-    },
-    "aurora": {
-      "primary": "#ff9e00",
-      "secondary": "#ff5400",
-      "tertiary": "#9d4edd"
-    },
-    "mountains": {
-      "far": "#211635",
-      "ridgeHighlight": "#6b4984",
-      "mid": "#2c1e45"
-    },
-    "snow": {
-      "backTop": "#c9bdd6",
-      "backBottom": "#e2d9ec",
-      "frontTop": "#ece4f3",
-      "frontBottom": "#f8f3fc",
-      "shadow": "#9f8eb3",
-      "flakes": "#fff8f0"
-    },
-    "tent": {
-      "sideWall": "#2c2044",
-      "frontWall": "#3d2c5e",
-      "flap": "#221836",
-      "glowCore": "#ffe599",
-      "glowMid": "#ffb703",
-      "glowEdge": "#fb8500"
-    },
-    "fire": {
-      "outer": "#ff5400",
-      "mid": "#ff9e00",
-      "inner": "#ffe169",
-      "poolCore": "#ff9e00",
-      "poolEdge": "#ff5400"
-    },
-    "tux": {
-      "body": "#121520",
-      "belly": "#f7f5fa",
-      "beak": "#ff9f1c",
-      "beanie": "#f97316",
-      "beanieBrim": "#fb923c",
-      "beanieTrim": "#c2410c",
-      "mug": "#f97316"
-    }
-  },
-  "particles": {
-    "seed": 108,
-    "starCount": 32,
-    "snowCount": 26
+  "animations": {
+    "Aurora": "Gentle wave drift and opacity pulsing (9s–11.5s ease-in-out infinite alternate).",
+    "Campfire & Tent": "Flickering flames (1.2s–1.6s alternate) and rising embers.",
+    "Tux & Mug": "Gentle breathing idle motion and rising steam wisps.",
+    "Stars & Snow": "Staggered star twinkle and seamless downward snowfall."
   }
 }

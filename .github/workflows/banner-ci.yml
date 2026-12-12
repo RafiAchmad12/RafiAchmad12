@@ -1,23 +1,23 @@
-name: Banner Asset CI
+name: Banner Gallery CI
 
 on:
   push:
     branches: [main]
     paths:
-      - "assets/banner.svg"
+      - "assets/*.svg"
       - "themes/**"
       - "scripts/banner_pipeline.py"
       - ".github/workflows/banner-ci.yml"
   pull_request:
     paths:
-      - "assets/banner.svg"
+      - "assets/*.svg"
       - "themes/**"
       - "scripts/banner_pipeline.py"
   workflow_dispatch:
 
 jobs:
-  verify-banner:
-    name: Verify SVG banner & theme builds
+  verify-gallery:
+    name: Verify SVG gallery & prompt specs
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,12 +26,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Verify production banner asset
-        run: python3 scripts/banner_pipeline.py verify --svg assets/banner.svg --json
+      - name: Verify all gallery SVGs
+        run: python3 scripts/banner_pipeline.py verify --all --json
 
-      - name: Smoke-test theme builds
+      - name: Smoke-test one-shot prompt compilation
         run: |
-          for theme in themes/*.json; do
-            [ "$(basename "$theme")" = "schema.json" ] && continue
-            python3 scripts/banner_pipeline.py build --theme "$theme" --out "/tmp/$(basename "$theme" .json).svg" --json
+          for spec in themes/*.json; do
+            [ "$(basename "$spec")" = "schema.json" ] && continue
+            python3 scripts/banner_pipeline.py prompt --spec "$spec" --json >/dev/null
           done

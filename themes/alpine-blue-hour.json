@@ -1,71 +1,20 @@
 {
   "name": "alpine-blue-hour",
-  "scene": "alpine-blue-hour",
-  "ariaLabel": "Alpine blue-hour twilight sky, snow-capped Alps, layered pine forest, glowing campsite, fireflies, and Tux drinking hot chocolate",
-  "canvas": {
-    "width": 900,
-    "height": 260,
-    "rx": 14
+  "canvas": { "width": 900, "height": 260, "rx": 14 },
+  "focalPosition": "RIGHT",
+  "layers": {
+    "backdrop": "Crisp blue-hour twilight gradient from deep alpine navy (#0b1528) to slate-blue (#263c5e) and dusk horizon (#495f82), accented with 18 faint early stars.",
+    "skyEffects": "Subtle translucent low-lying mist band (#9db4d4) drifting across the mountain foothills.",
+    "midground": "Towering jagged snow-capped Alps in two depth layers (#384e73 far ridges, #1d2e4c foreground peaks) with angular white and ice-blue snow facets (#dce8f7) and layered evergreen pines (#0d2622, #143830, #1c4a3e).",
+    "foreground": "Mossy woodland clearing (#11241c to #1b362a) with gray alpine boulders, grass tufts, a cozy A-frame tent glowing golden (#ffb703), and a crackling stone-ringed campfire (#ff5400, #ff9e00, #ffd166).",
+    "subject": "Tux wearing a red-and-orange knit scarf, seated on a wooden log beside the fire holding a mug of warm hot chocolate with rich brown cocoa at the rim.",
+    "particles": "Dark framing pine branches at the bottom corners, 18 glowing fireflies drifting through the clearing, and rising campfire embers."
   },
-  "palette": {
-    "sky": {
-      "top": "#0b1528",
-      "mid": "#263c5e",
-      "horizon": "#495f82",
-      "stars": "#e6f0ff"
-    },
-    "mountains": {
-      "far": "#384e73",
-      "fore": "#1d2e4c",
-      "snowFacet": "#dce8f7",
-      "snowShade": "#a8c0de",
-      "mist": "#9db4d4"
-    },
-    "forest": {
-      "dark": "#0d2622",
-      "mid": "#143830",
-      "light": "#1c4a3e"
-    },
-    "clearing": {
-      "top": "#11241c",
-      "bottom": "#1b362a",
-      "boulder": "#4d596b",
-      "boulderHighlight": "#718096",
-      "grass": "#254d3c"
-    },
-    "tent": {
-      "sideWall": "#1f3247",
-      "frontWall": "#2c4663",
-      "flap": "#162436",
-      "glowCore": "#fff1b8",
-      "glowMid": "#ffb703",
-      "glowEdge": "#fb8500"
-    },
-    "fire": {
-      "outer": "#ff5400",
-      "mid": "#ff9e00",
-      "inner": "#ffd166",
-      "poolCore": "#ffb703",
-      "poolEdge": "#ff5400"
-    },
-    "tux": {
-      "body": "#121724",
-      "belly": "#f4f8fc",
-      "beak": "#ff9f1c",
-      "scarf": "#d62828",
-      "scarfStripe": "#f77f00",
-      "mug": "#3a6ea5",
-      "cocoa": "#5c2c16",
-      "steam": "#eef5ff"
-    },
-    "particles": {
-      "fireflyCore": "#fff3b0",
-      "fireflyGlow": "#caff70"
-    }
-  },
-  "particles": {
-    "seed": 77,
-    "starCount": 18,
-    "fireflyCount": 18
+  "animations": {
+    "Hot Chocolate Steam": "Delicate white steam wisps rising and curling upward before fading out (3s–4.5s ease-in-out infinite).",
+    "Campfire & Tent Glow": "Soft flickering flame scale/opacity (1.2s–1.8s infinite alternate) and subtle golden lantern pulsing.",
+    "Tux": "Gentle, relaxed breathing idle motion (3.5s ease-in-out infinite alternate).",
+    "Forest Sway & Mountain Mist": "Subtle wind sway on pine treetops (6s–9s) and slow horizontal drift on foothill mist (12s–16s).",
+    "Fireflies & Embers": "Softly pulsing fireflies (5s–8s alternate) and rising campfire embers."
   }
 }

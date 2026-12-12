@@ -1,64 +1,19 @@
 {
   "name": "arctic-aurora",
-  "ariaLabel": "Arctic night sky with aurora borealis, snowy mountains, campsite, and Tux the Linux penguin",
-  "canvas": {
-    "width": 900,
-    "height": 260,
-    "rx": 14
+  "canvas": { "width": 900, "height": 260, "rx": 14 },
+  "focalPosition": "RIGHT",
+  "layers": {
+    "backdrop": "A deep midnight-blue linear gradient (#040711 to #0d1b36) filled with 25–35 crisp vector stars of varying sizes.",
+    "skyEffects": "Two overlapping, flowing translucent aurora ribbon paths sweeping across the upper sky using emerald (#00ff9d), cyan (#00d2ff), and soft violet (#9d4edd) gradients with a subtle <feGaussianBlur> filter.",
+    "midground": "Layered minimalist silhouettes of jagged snow-capped peaks in muted indigo-slate (#132240) transitioning into cool moonlight snowdrifts (#b8cce4 to #eef6ff).",
+    "foreground": "A small, cozy geometric A-frame tent with a warm amber interior glow (#ffb703) beside a crackling campfire built from crossed logs with layered orange/yellow flames.",
+    "subject": "A clean vector illustration of Tux (the Linux penguin) wearing a red knit beanie, sitting on a snow-dusted log beside the fire holding a steaming mug.",
+    "particles": "20–30 small white circular snowflakes scattered at varying depths across the scene."
   },
-  "palette": {
-    "sky": {
-      "top": "#040711",
-      "mid": "#081227",
-      "bottom": "#0d1b36",
-      "stars": "#eaf3ff"
-    },
-    "aurora": {
-      "primary": "#00ff9d",
-      "secondary": "#00d2ff",
-      "tertiary": "#9d4edd"
-    },
-    "mountains": {
-      "far": "#132240",
-      "ridgeHighlight": "#3a5683",
-      "mid": "#1a2e52"
-    },
-    "snow": {
-      "backTop": "#b8cce4",
-      "backBottom": "#d5e5f7",
-      "frontTop": "#dceafa",
-      "frontBottom": "#eef6ff",
-      "shadow": "#8ea9cc",
-      "flakes": "#ffffff"
-    },
-    "tent": {
-      "sideWall": "#1c3054",
-      "frontWall": "#274372",
-      "flap": "#182a4a",
-      "glowCore": "#ffe599",
-      "glowMid": "#ffb703",
-      "glowEdge": "#fb8500"
-    },
-    "fire": {
-      "outer": "#ff6d00",
-      "mid": "#ff9e00",
-      "inner": "#ffe169",
-      "poolCore": "#ffb703",
-      "poolEdge": "#fb8500"
-    },
-    "tux": {
-      "body": "#121724",
-      "belly": "#f4f8fc",
-      "beak": "#ff9f1c",
-      "beanie": "#d62828",
-      "beanieBrim": "#e63946",
-      "beanieTrim": "#a81c28",
-      "mug": "#e63946"
-    }
-  },
-  "particles": {
-    "seed": 42,
-    "starCount": 30,
-    "snowCount": 26
+  "animations": {
+    "Aurora": "Gentle horizontal wave drift, subtle scale/skew morphing, and slow opacity pulsing (8s–12s ease-in-out infinite alternate).",
+    "Campfire & Tent Glow": "Soft flickering flame scale/opacity (1.2s–1.8s infinite alternate) and tiny glowing embers drifting upward and fading out.",
+    "Tux & Mug": "Subtle cozy breathing motion on Tux and gentle rising wisps of steam from the mug.",
+    "Stars & Snow": "Staggered star twinkling (2s–4s infinite alternate) and seamless downward snowfall with slight horizontal sway (6s–10s linear infinite)."
   }
 }

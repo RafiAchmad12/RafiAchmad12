@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" data-scene="arctic-aurora" role="img" aria-label="Arctic night sky with solar amber aurora, snowy mountains, campsite, and Tux the Linux penguin">
+  <defs>
+    <clipPath id="card-clip">
+      <rect width="900" height="260" rx="14"/>
+    </clipPath>
+
+    <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090612"/>
+      <stop offset="55%" stop-color="#160d24"/>
+      <stop offset="100%" stop-color="#261634"/>
+    </linearGradient>
+
+    <linearGradient id="aurora-g1" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0%" stop-color="#ff9e00" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#ff9e00" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#ff5400" stop-opacity="0.78"/>
+      <stop offset="82%" stop-color="#9d4edd" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#9d4edd" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="aurora-g2" x1="0" y1="0.2" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9d4edd" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#ff5400" stop-opacity="0.65"/>
+      <stop offset="58%" stop-color="#ff9e00" stop-opacity="0.72"/>
+      <stop offset="85%" stop-color="#ff5400" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff9e00" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="aurora-blur" x="-15%" y="-35%" width="130%" height="170%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+
+    <filter id="aurora-blur-soft" x="-15%" y="-35%" width="130%" height="170%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <linearGradient id="snow-grad-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9bdd6"/>
+      <stop offset="100%" stop-color="#e2d9ec"/>
+    </linearGradient>
+
+    <linearGradient id="snow-grad-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ece4f3"/>
+      <stop offset="100%" stop-color="#f8f3fc"/>
+    </linearGradient>
+
+    <radialGradient id="tent-glow-grad" cx="0.5" cy="0.7" r="0.65">
+      <stop offset="0%" stop-color="#ffe599"/>
+      <stop offset="45%" stop-color="#ffb703"/>
+      <stop offset="100%" stop-color="#fb8500"/>
+    </radialGradient>
+
+    <radialGradient id="fire-light-grad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ff9e00" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#ff5400" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ff5400" stop-opacity="0"/>
+    </radialGradient>
+
+    <style><![CDATA[
+      .star { transform-box: fill-box; transform-origin: center; }
+      .s1 { animation: twinkle 2.4s ease-in-out infinite alternate; }
+      .s2 { animation: twinkle 3.1s ease-in-out 0.7s infinite alternate; }
+      .s3 { animation: twinkle 3.8s ease-in-out 1.4s infinite alternate; }
+      .s4 { animation: twinkle 2.7s ease-in-out 2.1s infinite alternate; }
+      .aurora-1 { transform-box: fill-box; transform-origin: center; animation: auroraWaveA 9s ease-in-out infinite alternate; }
+      .aurora-2 { transform-box: fill-box; transform-origin: center; animation: auroraWaveB 11.5s ease-in-out infinite alternate; }
+      .tent-glow { animation: tentPulse 2.4s ease-in-out infinite alternate; }
+      .fire-pool { transform-box: fill-box; transform-origin: center; animation: firePool 1.5s ease-in-out infinite alternate; }
+      .flame-outer { transform-box: fill-box; transform-origin: center bottom; animation: flameOuter 1.35s ease-in-out infinite alternate; }
+      .flame-mid { transform-box: fill-box; transform-origin: center bottom; animation: flameMid 1.2s ease-in-out 0.2s infinite alternate; }
+      .flame-inner { transform-box: fill-box; transform-origin: center bottom; animation: flameInner 1.6s ease-in-out 0.4s infinite alternate; }
+      .ember-1 { animation: emberRise 2.4s ease-out infinite; }
+      .ember-2 { animation: emberRise 2.9s ease-out 0.9s infinite; }
+      .ember-3 { animation: emberRise 2.1s ease-out 1.5s infinite; }
+      .ember-4 { animation: emberRise 3.2s ease-out 0.4s infinite; }
+      .tux-breathe { transform-box: fill-box; transform-origin: center bottom; animation: tuxBreathe 3.6s ease-in-out infinite alternate; }
+      .steam-1 { animation: steamRise 2.8s ease-in-out infinite; }
+      .steam-2 { animation: steamRise 3.2s ease-in-out 0.9s infinite; }
+      .steam-3 { animation: steamRise 2.6s ease-in-out 1.7s infinite; }
+      .flake-a { animation: snowA 6.5s linear infinite; }
+      .flake-b { animation: snowB 8.2s linear infinite; }
+      .flake-c { animation: snowC 9.6s linear infinite; }
+
+      @keyframes twinkle { 0% { opacity: 0.25; transform: scale(0.75); } 100% { opacity: 1; transform: scale(1.18); } }
+      @keyframes auroraWaveA { 0% { transform: translate(-18px, 3px) scaleY(0.94) skewX(-3deg); opacity: 0.65; } 50% { transform: translate(10px, -4px) scaleY(1.06) skewX(2deg); opacity: 0.92; } 100% { transform: translate(26px, 2px) scaleY(0.98) skewX(5deg); opacity: 0.72; } }
+      @keyframes auroraWaveB { 0% { transform: translate(20px, -2px) scaleY(1.04) skewX(4deg); opacity: 0.55; } 50% { transform: translate(-8px, 5px) scaleY(0.92) skewX(-2deg); opacity: 0.85; } 100% { transform: translate(-24px, -3px) scaleY(1.08) skewX(-5deg); opacity: 0.62; } }
+      @keyframes tentPulse { 0% { opacity: 0.82; } 100% { opacity: 1; } }
+      @keyframes firePool { 0% { transform: scale(0.94); opacity: 0.72; } 100% { transform: scale(1.07); opacity: 1; } }
+      @keyframes flameOuter { 0% { transform: scale(0.94, 0.92) skewX(-3deg); opacity: 0.9; } 50% { transform: scale(1.03, 1.07) skewX(2deg); opacity: 1; } 100% { transform: scale(0.97, 1.02) skewX(4deg); opacity: 0.88; } }
+      @keyframes flameMid { 0% { transform: scale(1.04, 0.95) skewX(3deg); opacity: 0.92; } 100% { transform: scale(0.93, 1.08) skewX(-3deg); opacity: 1; } }
+      @keyframes flameInner { 0% { transform: scale(0.9, 0.92); opacity: 0.85; } 100% { transform: scale(1.08, 1.12); opacity: 1; } }
+      @keyframes emberRise { 0% { transform: translate(0, 0) scale(1); opacity: 0; } 20% { opacity: 0.95; } 70% { transform: translate(5px, -22px) scale(0.75); opacity: 0.65; } 100% { transform: translate(-4px, -38px) scale(0.3); opacity: 0; } }
+      @keyframes tuxBreathe { 0% { transform: translateY(0) scaleY(1); } 100% { transform: translateY(-0.8px) scaleY(1.02); } }
+      @keyframes steamRise { 0% { transform: translate(0, 0) scale(0.85); opacity: 0; } 25% { opacity: 0.62; } 70% { transform: translate(3px, -11px) scale(1.05); opacity: 0.35; } 100% { transform: translate(-2px, -20px) scale(1.15); opacity: 0; } }
+      @keyframes snowA { 0% { transform: translate(0, 0); opacity: 0; } 10% { opacity: 0.85; } 50% { transform: translate(11px, 140px); opacity: 0.9; } 90% { opacity: 0.7; } 100% { transform: translate(-5px, 280px); opacity: 0; } }
+      @keyframes snowB { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 0.7; } 50% { transform: translate(-12px, 140px); opacity: 0.78; } 90% { opacity: 0.55; } 100% { transform: translate(7px, 280px); opacity: 0; } }
+      @keyframes snowC { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 0.55; } 50% { transform: translate(8px, 140px); opacity: 0.65; } 90% { opacity: 0.45; } 100% { transform: translate(-8px, 280px); opacity: 0; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation-play-state: paused !important; }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <g id="sky">
+      <rect width="900" height="260" fill="url(#sky-grad)"/>
+    </g>
+
+    <g id="stars" fill="#fff2e0">
+      <circle class="star s1" cx="157" cy="105" r="1.5"/>
+      <circle class="star s2" cx="701" cy="63" r="1.5"/>
+      <circle class="star s3" cx="411" cy="39" r="1.7"/>
+      <circle class="star s4" cx="330" cy="41" r="1.0"/>
+      <circle class="star s1" cx="752" cy="123" r="1.1"/>
+      <circle class="star s2" cx="138" cy="38" r="0.9"/>
+      <circle class="star s3" cx="596" cy="68" r="0.9"/>
+      <circle class="star s4" cx="354" cy="98" r="1.7"/>
+      <circle class="star s1" cx="423" cy="41" r="1.4"/>
+      <circle class="star s2" cx="732" cy="92" r="1.4"/>
+      <circle class="star s3" cx="80" cy="109" r="1.5"/>
+      <circle class="star s4" cx="857" cy="71" r="0.8"/>
+      <circle class="star s1" cx="850" cy="106" r="1.1"/>
+      <circle class="star s2" cx="689" cy="44" r="1.0"/>
+      <circle class="star s3" cx="801" cy="76" r="1.0"/>
+      <circle class="star s4" cx="47" cy="22" r="1.2"/>
+      <circle class="star s1" cx="810" cy="127" r="1.3"/>
+      <circle class="star s2" cx="439" cy="37" r="1.7"/>
+      <circle class="star s3" cx="264" cy="102" r="1.2"/>
+      <circle class="star s4" cx="668" cy="15" r="1.1"/>
+      <circle class="star s1" cx="827" cy="113" r="1.0"/>
+      <circle class="star s2" cx="636" cy="60" r="1.3"/>
+      <circle class="star s3" cx="51" cy="43" r="1.5"/>
+      <circle class="star s4" cx="833" cy="75" r="1.6"/>
+      <circle class="star s1" cx="219" cy="27" r="1.3"/>
+      <circle class="star s2" cx="178" cy="21" r="1.5"/>
+      <circle class="star s3" cx="653" cy="37" r="1.6"/>
+      <circle class="star s4" cx="163" cy="57" r="1.0"/>
+      <circle class="star s1" cx="97" cy="115" r="1.6"/>
+      <circle class="star s2" cx="684" cy="54" r="0.9"/>
+      <circle class="star s3" cx="780" cy="19" r="1.2"/>
+      <circle class="star s4" cx="435" cy="54" r="1.5"/>
+      <path class="star s2" d="M188 86 L190 91 L195 93 L190 95 L188 100 L186 95 L181 93 L186 91 Z"/>
+      <path class="star s1" d="M588 76 L590 80 L594 82 L590 84 L588 88 L586 84 L582 82 L586 80 Z"/>
+    </g>
+
+    <g id="aurora">
+      <g class="aurora-1" filter="url(#aurora-blur-soft)">
+        <path d="M-40 128 C75 62, 165 138, 285 88 C395 42, 480 118, 615 62 C685 34, 745 58, 795 44 L795 16 C735 30, 670 10, 600 38 C468 90, 385 16, 270 62 C152 110, 65 36, -40 100 Z" fill="url(#aurora-g1)"/>
+      </g>
+      <g class="aurora-1" filter="url(#aurora-blur)">
+        <path d="M-20 122 C88 68, 178 134, 294 84 C402 38, 488 112, 622 58 C680 34, 730 52, 770 42 L770 28 C725 38, 672 22, 612 46 C482 96, 398 24, 286 70 C172 118, 84 52, -20 106 Z" fill="url(#aurora-g1)" opacity="0.85"/>
+      </g>
+      <g class="aurora-2" filter="url(#aurora-blur)">
+        <path d="M35 84 C140 132, 235 46, 355 96 C465 142, 560 56, 690 92 C740 106, 785 88, 830 74 L830 48 C780 62, 735 78, 682 64 C554 28, 460 112, 348 68 C228 20, 134 104, 35 58 Z" fill="url(#aurora-g2)" opacity="0.82"/>
+      </g>
+    </g>
+
+    <g id="mountains">
+      <path d="M0 202 L48 158 L94 182 L156 134 L218 176 L278 144 L344 186 L402 152 L462 184 L528 138 L592 178 L646 154 L710 186 L776 148 L842 180 L900 156 L900 220 L0 220 Z" fill="#211635"/>
+      <path d="M156 134 L172 162 L152 156 L142 170 L124 166 Z" fill="#6b4984" opacity="0.55"/>
+      <path d="M278 144 L294 168 L276 164 L264 176 L248 168 Z" fill="#6b4984" opacity="0.45"/>
+      <path d="M528 138 L546 166 L526 158 L512 172 L496 164 Z" fill="#6b4984" opacity="0.55"/>
+      <path d="M776 148 L792 172 L774 166 L762 178 L748 170 Z" fill="#6b4984" opacity="0.42"/>
+      <path d="M0 208 L76 174 L142 196 L232 166 L312 198 L398 172 L482 200 L566 176 L654 198 L748 174 L828 196 L900 180 L900 230 L0 230 Z" fill="#2c1e45"/>
+    </g>
+
+    <g id="snow-plain">
+      <path d="M0 198 C160 184, 300 212, 480 196 C640 182, 780 190, 900 198 L900 260 L0 260 Z" fill="url(#snow-grad-back)"/>
+      <path d="M0 224 C150 206, 330 234, 520 214 C670 198, 795 212, 900 220 L900 260 L0 260 Z" fill="url(#snow-grad-front)"/>
+      <ellipse class="fire-pool" cx="684" cy="228" rx="68" ry="18" fill="url(#fire-light-grad)"/>
+    </g>
+
+    <g id="campsite">
+      <g id="tent">
+        <ellipse cx="798" cy="218" rx="54" ry="8" fill="#9f8eb3" opacity="0.45"/>
+        <polygon points="784,154 832,162 854,216 806,216" fill="#2c2044"/>
+        <polygon points="738,214 784,154 806,216" fill="#3d2c5e"/>
+        <polygon class="tent-glow" points="755,214 780,174 794,215" fill="url(#tent-glow-grad)"/>
+        <polygon points="752,214 780,174 762,214" fill="#221836"/>
+        <polygon points="794,215 780,174 801,215" fill="#2c2044"/>
+        <path d="M782 154 L833 162 L830 166 L782 158 Z" fill="#ece4f3"/>
+        <line x1="738" y1="214" x2="725" y2="219" stroke="#3c557d" stroke-width="1.2"/>
+        <circle cx="725" cy="219" r="1.4" fill="#2a3d5e"/>
+      </g>
+
+      <g id="campfire" transform="translate(682, 222)">
+        <ellipse cx="-14" cy="3" rx="4.2" ry="2.6" fill="#3b4963"/>
+        <ellipse cx="-7" cy="5" rx="4.5" ry="2.8" fill="#4b5b78"/>
+        <ellipse cx="2" cy="5.5" rx="4.6" ry="2.7" fill="#354259"/>
+        <ellipse cx="10" cy="4.5" rx="4.4" ry="2.6" fill="#4d5e7c"/>
+        <ellipse cx="16" cy="2" rx="3.8" ry="2.4" fill="#3b4963"/>
+        <rect x="-15" y="-2" width="28" height="5" rx="2.2" transform="rotate(14)" fill="#5c3a21"/>
+        <rect x="-13" y="-1" width="28" height="5" rx="2.2" transform="rotate(-16)" fill="#472b17"/>
+        <path class="flame-outer" d="M-10 0 C-12 -10, -4 -17, 0 -27 C5 -17, 13 -10, 10 0 C7 4, -7 4, -10 0 Z" fill="#ff5400"/>
+        <path class="flame-mid" d="M-6.5 0 C-8 -8, -2 -14, 0 -21 C4 -13, 8 -8, 6.5 0 C4 3, -4 3, -6.5 0 Z" fill="#ff9e00"/>
+        <path class="flame-inner" d="M-3.5 0 C-4.5 -5, -1 -9, 0 -14 C2 -9, 4.5 -5, 3.5 0 C2 2, -2 2, -3.5 0 Z" fill="#ffe169"/>
+        <circle class="ember-1" cx="-3" cy="-18" r="1.3" fill="#ffe169"/>
+        <circle class="ember-2" cx="4" cy="-21" r="1.1" fill="#ff9e00"/>
+        <circle class="ember-3" cx="0" cy="-24" r="1.4" fill="#ffe169"/>
+        <circle class="ember-4" cx="-5" cy="-15" r="1.0" fill="#ff5400"/>
+      </g>
+    </g>
+
+    <g id="tux" transform="translate(578, 174)">
+      <ellipse cx="32" cy="54" rx="30" ry="5" fill="#9f8eb3" opacity="0.5"/>
+      <g id="tux-log">
+        <rect x="4" y="42" width="56" height="12" rx="5.5" fill="#52331d"/>
+        <ellipse cx="6" cy="48" rx="3.2" ry="5.5" fill="#7d5333"/>
+        <path d="M10 42 C18 40, 28 41, 34 43 C27 45, 16 44, 10 42 Z" fill="#f8f3fc"/>
+      </g>
+      <g class="tux-breathe">
+        <ellipse cx="19" cy="34" rx="5" ry="11" transform="rotate(18 19 34)" fill="#121520"/>
+        <ellipse cx="32" cy="31" rx="14.5" ry="17" fill="#121520"/>
+        <ellipse cx="34" cy="33" rx="10" ry="13.5" fill="#f7f5fa"/>
+        <circle cx="32" cy="14" r="10.8" fill="#121520"/>
+        <ellipse cx="30" cy="13.2" rx="2.6" ry="3.1" fill="#ffffff"/>
+        <ellipse cx="36.2" cy="13.2" rx="2.5" ry="3.1" fill="#ffffff"/>
+        <circle cx="30.8" cy="13.5" r="1.35" fill="#0b0e17"/>
+        <circle cx="36.8" cy="13.5" r="1.35" fill="#0b0e17"/>
+        <circle cx="31.3" cy="12.7" r="0.5" fill="#ffffff"/>
+        <circle cx="37.3" cy="12.7" r="0.5" fill="#ffffff"/>
+        <path d="M29.5 16.8 C32.5 15.5, 36.5 15.6, 39.2 17.5 C36.5 19.6, 32 19.8, 29.5 16.8 Z" fill="#ff9f1c"/>
+        <path d="M30.5 17.3 C33.2 18.2, 36 18.1, 38.2 17.4" fill="none" stroke="#c96f00" stroke-width="0.6"/>
+        <g id="tux-beanie">
+          <circle cx="29.5" cy="0.5" r="3.4" fill="#f7f5fa"/>
+          <path d="M21 10.5 C21 3, 27 0.5, 32 0.5 C37 0.5, 42.5 3.2, 42.5 10.5 Z" fill="#f97316"/>
+          <rect x="20.2" y="8.2" width="23.2" height="4.2" rx="2" fill="#fb923c"/>
+          <path d="M24 8.5 V12 M28 8.5 V12 M32 8.5 V12 M36 8.5 V12 M40 8.5 V12" stroke="#c2410c" stroke-width="0.9"/>
+        </g>
+        <ellipse cx="44" cy="31" rx="4.5" ry="9.5" transform="rotate(-38 44 31)" fill="#121520"/>
+        <g id="mug" transform="translate(47, 26)">
+          <path d="M7.5 2 C10.5 2, 10.5 7.5, 7.5 7.5" fill="none" stroke="#f97316" stroke-width="1.6"/>
+          <rect x="0" y="0.5" width="8" height="8.5" rx="1.6" fill="#f97316"/>
+          <ellipse cx="4" cy="0.8" rx="3.8" ry="1.1" fill="#fff5e6"/>
+          <path class="steam-1" d="M2.2 -1 C1 -4, 3.6 -6.5, 2.2 -10" fill="none" stroke="#f8f3fc" stroke-width="1.1" stroke-linecap="round"/>
+          <path class="steam-2" d="M4.6 -1.5 C5.8 -4.5, 3.4 -7, 4.8 -10.5" fill="none" stroke="#f8f3fc" stroke-width="1.1" stroke-linecap="round"/>
+          <path class="steam-3" d="M6.4 -1 C5.4 -3.8, 7.2 -6, 6.2 -9" fill="none" stroke="#f8f3fc" stroke-width="0.9" stroke-linecap="round"/>
+        </g>
+      </g>
+      <path d="M22 47 C24 44.5, 29 45, 31 48 C28.5 49.5, 23.5 49.5, 22 47 Z" fill="#ff9f1c"/>
+      <path d="M35 47.5 C37 45, 42 45, 44.5 47.8 C42 49.6, 37 49.6, 35 47.5 Z" fill="#ff9f1c"/>
+    </g>
+
+    <g id="snowfall" fill="#fff8f0">
+      <circle class="flake-a" cx="306" cy="-8" r="1.6" style="animation-delay: -4.8s"/>
+      <circle class="flake-b" cx="123" cy="-8" r="1.7" style="animation-delay: -8.1s"/>
+      <circle class="flake-c" cx="596" cy="-6" r="2.0" style="animation-delay: -4.0s"/>
+      <circle class="flake-a" cx="301" cy="-12" r="2.0" style="animation-delay: -1.7s"/>
+      <circle class="flake-b" cx="335" cy="-10" r="1.2" style="animation-delay: -1.7s"/>
+      <circle class="flake-c" cx="810" cy="-6" r="1.9" style="animation-delay: -5.4s"/>
+      <circle class="flake-a" cx="160" cy="-8" r="2.2" style="animation-delay: -7.5s"/>
+      <circle class="flake-b" cx="701" cy="-12" r="1.3" style="animation-delay: -3.3s"/>
+      <circle class="flake-c" cx="208" cy="-6" r="1.9" style="animation-delay: -0.5s"/>
+      <circle class="flake-a" cx="418" cy="-12" r="1.2" style="animation-delay: -7.2s"/>
+      <circle class="flake-b" cx="292" cy="-8" r="2.0" style="animation-delay: -4.6s"/>
+      <circle class="flake-c" cx="684" cy="-6" r="1.8" style="animation-delay: -0.7s"/>
+      <circle class="flake-a" cx="496" cy="-10" r="1.7" style="animation-delay: -5.8s"/>
+      <circle class="flake-b" cx="50" cy="-6" r="1.6" style="animation-delay: -4.2s"/>
+      <circle class="flake-c" cx="819" cy="-8" r="1.5" style="animation-delay: -3.6s"/>
+      <circle class="flake-a" cx="646" cy="-10" r="1.6" style="animation-delay: -5.8s"/>
+      <circle class="flake-b" cx="545" cy="-12" r="1.4" style="animation-delay: -7.8s"/>
+      <circle class="flake-c" cx="574" cy="-6" r="1.5" style="animation-delay: -1.0s"/>
+      <circle class="flake-a" cx="275" cy="-6" r="1.4" style="animation-delay: -6.6s"/>
+      <circle class="flake-b" cx="610" cy="-8" r="2.0" style="animation-delay: -7.9s"/>
+      <circle class="flake-c" cx="295" cy="-8" r="1.4" style="animation-delay: -7.8s"/>
+      <circle class="flake-a" cx="499" cy="-12" r="1.6" style="animation-delay: -7.3s"/>
+      <circle class="flake-b" cx="118" cy="-10" r="2.0" style="animation-delay: -6.1s"/>
+      <circle class="flake-c" cx="464" cy="-6" r="1.2" style="animation-delay: -7.1s"/>
+      <circle class="flake-a" cx="225" cy="-8" r="1.6" style="animation-delay: -6.1s"/>
+      <circle class="flake-b" cx="119" cy="-8" r="1.8" style="animation-delay: -0.4s"/>
+    </g>
+  </g>
+</svg>
