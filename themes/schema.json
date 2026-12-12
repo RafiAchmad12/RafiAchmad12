@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Arctic Banner Theme Tokens",
+  "description": "Configuration schema for generating self-contained animated GitHub profile SVG banners.",
+  "type": "object",
+  "required": [
+    "name",
+    "ariaLabel",
+    "canvas",
+    "palette",
+    "particles"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Human-readable theme identifier."
+    },
+    "ariaLabel": {
+      "type": "string",
+      "description": "Accessible SVG description for screen readers."
+    },
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height", "rx"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 300, "maximum": 1600 },
+        "height": { "type": "integer", "minimum": 120, "maximum": 600 },
+        "rx": { "type": "integer", "minimum": 0, "maximum": 40 }
+      }
+    },
+    "palette": {
+      "type": "object",
+      "required": ["sky", "aurora", "mountains", "snow", "tent", "fire", "tux"],
+      "properties": {
+        "sky": {
+          "type": "object",
+          "required": ["top", "mid", "bottom", "stars"],
+          "properties": {
+            "top": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "mid": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "bottom": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "stars": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          }
+        },
+        "aurora": {
+          "type": "object",
+          "required": ["primary", "secondary", "tertiary"],
+          "properties": {
+            "primary": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "secondary": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "tertiary": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          }
+        },
+        "mountains": {
+          "type": "object",
+          "required": ["far", "ridgeHighlight", "mid"],
+          "properties": {
+            "far": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "ridgeHighlight": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "mid": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          }
+        },
+        "snow": {
+          "type": "object",
+          "required": ["backTop", "backBottom", "frontTop", "frontBottom", "shadow", "flakes"],
+          "properties": {
+            "backTop": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "backBottom": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "frontTop": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "frontBottom": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "shadow": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "flakes": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          }
+        },
+        "tent": {
+          "type": "object",
+          "required": ["sideWall", "frontWall", "flap", "glowCore", "glowMid", "glowEdge"],
+          "properties": {
+            "sideWall": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "frontWall": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "flap": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "glowCore": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "glowMid": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "glowEdge": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          }
+        },
+        "fire": {
+          "type": "object",
+          "required": ["outer", "mid", "inner", "poolCore", "poolEdge"],
+          "properties": {
+            "outer": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "mid": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "inner": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "poolCore": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "poolEdge": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          }
+        },
+        "tux": {
+          "type": "object",
+          "required": ["body", "belly", "beak", "beanie", "beanieBrim", "beanieTrim", "mug"],
+          "properties": {
+            "body": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "belly": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "beak": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "beanie": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "beanieBrim": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "beanieTrim": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "mug": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          }
+        }
+      }
+    },
+    "particles": {
+      "type": "object",
+      "required": ["seed", "starCount", "snowCount"],
+      "properties": {
+        "seed": { "type": "integer" },
+        "starCount": { "type": "integer", "minimum": 10, "maximum": 60 },
+        "snowCount": { "type": "integer", "minimum": 10, "maximum": 50 }
+      }
+    }
+  }
+}

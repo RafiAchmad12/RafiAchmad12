@@ -1,0 +1,64 @@
+{
+  "name": "ember-ridge",
+  "ariaLabel": "Arctic night sky with solar amber aurora, snowy mountains, campsite, and Tux the Linux penguin",
+  "canvas": {
+    "width": 900,
+    "height": 260,
+    "rx": 14
+  },
+  "palette": {
+    "sky": {
+      "top": "#090612",
+      "mid": "#160d24",
+      "bottom": "#261634",
+      "stars": "#fff2e0"
+    },
+    "aurora": {
+      "primary": "#ff9e00",
+      "secondary": "#ff5400",
+      "tertiary": "#9d4edd"
+    },
+    "mountains": {
+      "far": "#211635",
+      "ridgeHighlight": "#6b4984",
+      "mid": "#2c1e45"
+    },
+    "snow": {
+      "backTop": "#c9bdd6",
+      "backBottom": "#e2d9ec",
+      "frontTop": "#ece4f3",
+      "frontBottom": "#f8f3fc",
+      "shadow": "#9f8eb3",
+      "flakes": "#fff8f0"
+    },
+    "tent": {
+      "sideWall": "#2c2044",
+      "frontWall": "#3d2c5e",
+      "flap": "#221836",
+      "glowCore": "#ffe599",
+      "glowMid": "#ffb703",
+      "glowEdge": "#fb8500"
+    },
+    "fire": {
+      "outer": "#ff5400",
+      "mid": "#ff9e00",
+      "inner": "#ffe169",
+      "poolCore": "#ff9e00",
+      "poolEdge": "#ff5400"
+    },
+    "tux": {
+      "body": "#121520",
+      "belly": "#f7f5fa",
+      "beak": "#ff9f1c",
+      "beanie": "#f97316",
+      "beanieBrim": "#fb923c",
+      "beanieTrim": "#c2410c",
+      "mug": "#f97316"
+    }
+  },
+  "particles": {
+    "seed": 108,
+    "starCount": 32,
+    "snowCount": 26
+  }
+}

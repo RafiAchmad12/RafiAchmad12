@@ -1,0 +1,37 @@
+name: Banner Asset CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/banner.svg"
+      - "themes/**"
+      - "scripts/banner_pipeline.py"
+      - ".github/workflows/banner-ci.yml"
+  pull_request:
+    paths:
+      - "assets/banner.svg"
+      - "themes/**"
+      - "scripts/banner_pipeline.py"
+  workflow_dispatch:
+
+jobs:
+  verify-banner:
+    name: Verify SVG banner & theme builds
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify production banner asset
+        run: python3 scripts/banner_pipeline.py verify --svg assets/banner.svg --json
+
+      - name: Smoke-test theme builds
+        run: |
+          for theme in themes/*.json; do
+            [ "$(basename "$theme")" = "schema.json" ] && continue
+            python3 scripts/banner_pipeline.py build --theme "$theme" --out "/tmp/$(basename "$theme" .json).svg" --json
+          done
