@@ -1,6 +1,6 @@
 ### Rafi Achmad
 
-![Contribution Calendar](https://ghchart.rshah.org/RafiAchmad12)
+![Contribution Calendar](https://ghchart.rshah.org/f97316/RafiAchmad12)
 
 **Latest Activity**
 <!--START_SECTION:activity-->
