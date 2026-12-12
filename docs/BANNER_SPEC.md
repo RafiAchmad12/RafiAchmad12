@@ -3,7 +3,7 @@
 **Asset:** [`assets/banner.svg`](../assets/banner.svg)  
 **Generator & Verifier:** [`scripts/banner_pipeline.py`](../scripts/banner_pipeline.py)  
 **Theme Schema:** [`themes/schema.json`](../themes/schema.json)  
-**Presets:** [`themes/arctic-aurora.json`](../themes/arctic-aurora.json), [`themes/ember-ridge.json`](../themes/ember-ridge.json)  
+**Presets:** [`themes/arctic-aurora.json`](../themes/arctic-aurora.json), [`themes/ember-ridge.json`](../themes/ember-ridge.json), [`themes/alpine-blue-hour.json`](../themes/alpine-blue-hour.json)  
 **CI Workflow:** [`.github/workflows/banner-ci.yml`](../.github/workflows/banner-ci.yml)  
 **Target Platform:** GitHub Profile `README.md` (`<img>` embed)  
 **Budget:** `<= 30,720` bytes (30 KB)
